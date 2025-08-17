@@ -96,7 +96,7 @@ public class WorldGenerator_StopTheBalls {
 					new Entity2D_Challenger_StopTheBalls(
 						world,
 						rect,
-						world.getGroundEntities(),
+						world.getGroundEntities_SolidOnly(),
 						world.getKillersEntities_forChallengers(),
 						space_center_x,
 						space_center_y,
