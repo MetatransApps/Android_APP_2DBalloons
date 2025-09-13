@@ -7,12 +7,15 @@ import java.util.List;
 import org.metatrans.apps.balloons.cfg.world.ConfigurationUtils_Level;
 import org.metatrans.apps.balloons.lib.R;
 import org.metatrans.apps.balloons.model.UserSettings_StopTheBalls;
+import org.metatrans.commons.Activity_Base_Ads_Banner;
+import org.metatrans.commons.IEarnedRewardCallback;
 import org.metatrans.commons.app.Application_Base;
 import org.metatrans.commons.cfg.menu.Config_MenuMain_Base;
 import org.metatrans.commons.cfg.menu.Config_MenuMain_Melody;
 import org.metatrans.commons.cfg.menu.IConfigurationMenu_Main;
 import org.metatrans.commons.cfg.sound.Config_MenuMain_Sound;
 import org.metatrans.commons.menu.Activity_Menu_Main_Base;
+import org.metatrans.commons.ui.Toast_Base;
 
 import android.app.Activity;
 import android.content.Intent;
@@ -168,7 +171,15 @@ public class Activity_Menu_Main extends Activity_Menu_Main_Base {
 						@Override
 						public void run() {
 
-							Activity_Menu_Main.this.openRewardedVideo();
+							Activity_Menu_Main.this.openRewardedVideo(new IEarnedRewardCallback() {
+								@Override
+								public void onEarnedReward() {
+
+									Activity_Base_Ads_Banner.timestamp_last_rewarded_ad_opening = System.currentTimeMillis();
+
+									Toast_Base.showToast_InCenter_Short(Activity_Menu_Main.this, "Reward earned");
+								}
+							});
 						}
 					};
 				}
