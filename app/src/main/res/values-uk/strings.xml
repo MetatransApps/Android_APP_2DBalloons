@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="balls">Повітряні кульки</string>
+    <string name="worldview">Тло</string>
+    <string name="background_fortress">Фортеця</string>
+    <string name="background_gradient_v1">Градієнт V1</string>
+    <string name="background_gradient_v2">Градієнт V2</string>
+    <string name="background_gradient_v3">Градієнт V3</string>
+    <string name="background_brickwall_v1">Цегляна стіна V1</string>
+    <string name="background_brickwall_v2">Цегляна стіна V2</string>
+    <string name="background_brickwall_v3">Цегляна стіна V3</string>
+    <plurals name="balloons_level_details_count">
+        <item quantity="one">%1$d кулька</item>
+        <item quantity="few">%1$d кульки</item>
+        <item quantity="many">%1$d кульок</item>
+        <item quantity="other">%1$d кульки</item>
+    </plurals>
+
+</resources>

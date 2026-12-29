@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="balls">Palloncini</string>
+    <string name="worldview">Sfondo</string>
+    <string name="background_fortress">Fortezza</string>
+    <string name="background_gradient_v1">Sfumatura V1</string>
+    <string name="background_gradient_v2">Sfumatura V2</string>
+    <string name="background_gradient_v3">Sfumatura V3</string>
+    <string name="background_brickwall_v1">Muro di mattoni V1</string>
+    <string name="background_brickwall_v2">Muro di mattoni V2</string>
+    <string name="background_brickwall_v3">Muro di mattoni V3</string>
+    <plurals name="balloons_level_details_count">
+        <item quantity="one">%1$d palloncino</item>
+        <item quantity="many">%1$d di palloncini</item>
+        <item quantity="other">%1$d palloncini</item>
+    </plurals>
+
+</resources>

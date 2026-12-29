@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="balls">البالونات</string>
+    <string name="worldview">الخلفية</string>
+    <string name="background_fortress">القلعة</string>
+    <string name="background_gradient_v1">تدرّج لوني V1</string>
+    <string name="background_gradient_v2">تدرّج لوني V2</string>
+    <string name="background_gradient_v3">تدرّج لوني V3</string>
+    <string name="background_brickwall_v1">جدار من الطوب V1</string>
+    <string name="background_brickwall_v2">جدار من الطوب V2</string>
+    <string name="background_brickwall_v3">جدار من الطوب V3</string>
+    <plurals name="balloons_level_details_count">
+        <item quantity="zero">%1$d بالون</item>
+        <item quantity="one">%1$d بالون</item>
+        <item quantity="two">%1$d بالونان</item>
+        <item quantity="few">%1$d بالونات</item>
+        <item quantity="many">%1$d بالونًا</item>
+        <item quantity="other">%1$d بالون</item>
+    </plurals>
+
+</resources>

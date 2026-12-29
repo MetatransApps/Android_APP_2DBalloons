@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="balls">풍선</string>
+    <string name="worldview">배경</string>
+    <string name="background_fortress">요새</string>
+    <string name="background_gradient_v1">그라데이션 V1</string>
+    <string name="background_gradient_v2">그라데이션 V2</string>
+    <string name="background_gradient_v3">그라데이션 V3</string>
+    <string name="background_brickwall_v1">벽돌 벽 V1</string>
+    <string name="background_brickwall_v2">벽돌 벽 V2</string>
+    <string name="background_brickwall_v3">벽돌 벽 V3</string>
+    <plurals name="balloons_level_details_count">
+        <item quantity="other">풍선 %1$d개</item>
+    </plurals>
+
+</resources>

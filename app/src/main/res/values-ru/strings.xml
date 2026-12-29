@@ -2,7 +2,7 @@
 <resources>
 	
     <string name="balls">Шарики</string>
-    <string name="worldview">Вид мира</string>
+    <string name="worldview">Фон</string>
     <string name="background_fortress">Крепость</string>
     <string name="background_gradient_v1">Градиент V1</string>
     <string name="background_gradient_v2">Градиент V2</string>
@@ -10,5 +10,11 @@
     <string name="background_brickwall_v1">Кирпичная стена V1</string>
     <string name="background_brickwall_v2">Кирпичная стена V2</string>
     <string name="background_brickwall_v3">Кирпичная стена V3</string>
-	
+    <plurals name="balloons_level_details_count">
+        <item quantity="one">%1$d шарик</item>
+        <item quantity="few">%1$d шарика</item>
+        <item quantity="many">%1$d шариков</item>
+        <item quantity="other">%1$d шарика</item>
+    </plurals>
+
 </resources>

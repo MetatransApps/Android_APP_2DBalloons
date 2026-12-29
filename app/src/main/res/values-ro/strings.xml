@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="balls">Baloane</string>
+    <string name="worldview">Fundal</string>
+    <string name="background_fortress">Fortăreață</string>
+    <string name="background_gradient_v1">Degradeu V1</string>
+    <string name="background_gradient_v2">Degradeu V2</string>
+    <string name="background_gradient_v3">Degradeu V3</string>
+    <string name="background_brickwall_v1">Zid de cărămidă V1</string>
+    <string name="background_brickwall_v2">Zid de cărămidă V2</string>
+    <string name="background_brickwall_v3">Zid de cărămidă V3</string>
+    <plurals name="balloons_level_details_count">
+        <item quantity="one">%1$d balon</item>
+        <item quantity="few">%1$d baloane</item>
+        <item quantity="other">%1$d de baloane</item>
+    </plurals>
+
+</resources>

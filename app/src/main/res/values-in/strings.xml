@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="balls">Balon</string>
+    <string name="worldview">Latar belakang</string>
+    <string name="background_fortress">Benteng</string>
+    <string name="background_gradient_v1">Gradasi V1</string>
+    <string name="background_gradient_v2">Gradasi V2</string>
+    <string name="background_gradient_v3">Gradasi V3</string>
+    <string name="background_brickwall_v1">Dinding bata V1</string>
+    <string name="background_brickwall_v2">Dinding bata V2</string>
+    <string name="background_brickwall_v3">Dinding bata V3</string>
+    <plurals name="balloons_level_details_count">
+        <item quantity="other">%1$d balon</item>
+    </plurals>
+
+</resources>

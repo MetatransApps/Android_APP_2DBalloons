@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="balls">風船</string>
+    <string name="worldview">背景</string>
+    <string name="background_fortress">とりで</string>
+    <string name="background_gradient_v1">グラデーション V1</string>
+    <string name="background_gradient_v2">グラデーション V2</string>
+    <string name="background_gradient_v3">グラデーション V3</string>
+    <string name="background_brickwall_v1">レンガの壁 V1</string>
+    <string name="background_brickwall_v2">レンガの壁 V2</string>
+    <string name="background_brickwall_v3">レンガの壁 V3</string>
+    <plurals name="balloons_level_details_count">
+        <item quantity="other">風船 %1$d 個</item>
+    </plurals>
+
+</resources>

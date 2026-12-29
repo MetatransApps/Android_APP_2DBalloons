@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="balls">गुब्बारे</string>
+    <string name="worldview">पृष्ठभूमि</string>
+    <string name="background_fortress">किला</string>
+    <string name="background_gradient_v1">ग्रेडिएंट V1</string>
+    <string name="background_gradient_v2">ग्रेडिएंट V2</string>
+    <string name="background_gradient_v3">ग्रेडिएंट V3</string>
+    <string name="background_brickwall_v1">ईंटों की दीवार V1</string>
+    <string name="background_brickwall_v2">ईंटों की दीवार V2</string>
+    <string name="background_brickwall_v3">ईंटों की दीवार V3</string>
+    <plurals name="balloons_level_details_count">
+        <item quantity="one">%1$d गुब्बारा</item>
+        <item quantity="other">%1$d गुब्बारे</item>
+    </plurals>
+
+</resources>

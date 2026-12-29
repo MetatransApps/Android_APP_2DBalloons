@@ -14,5 +14,9 @@
     <string name="background_brickwall_v1">Brick-wall V1</string>
     <string name="background_brickwall_v2">Brick-wall V2</string>
     <string name="background_brickwall_v3">Brick-wall V3</string>
+    <plurals name="balloons_level_details_count">
+        <item quantity="one">%1$d balloon</item>
+        <item quantity="other">%1$d balloons</item>
+    </plurals>
 
 </resources>

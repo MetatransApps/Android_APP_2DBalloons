@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="balls">Ballons</string>
+    <string name="worldview">Arrière-plan</string>
+    <string name="background_fortress">Forteresse</string>
+    <string name="background_gradient_v1">Dégradé V1</string>
+    <string name="background_gradient_v2">Dégradé V2</string>
+    <string name="background_gradient_v3">Dégradé V3</string>
+    <string name="background_brickwall_v1">Mur de briques V1</string>
+    <string name="background_brickwall_v2">Mur de briques V2</string>
+    <string name="background_brickwall_v3">Mur de briques V3</string>
+    <plurals name="balloons_level_details_count">
+        <item quantity="one">%1$d ballon</item>
+        <item quantity="many">%1$d de ballons</item>
+        <item quantity="other">%1$d ballons</item>
+    </plurals>
+
+</resources>

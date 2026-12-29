@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="balls">Balonlar</string>
+    <string name="worldview">Arka plan</string>
+    <string name="background_fortress">Kale</string>
+    <string name="background_gradient_v1">Renk geçişi V1</string>
+    <string name="background_gradient_v2">Renk geçişi V2</string>
+    <string name="background_gradient_v3">Renk geçişi V3</string>
+    <string name="background_brickwall_v1">Tuğla duvar V1</string>
+    <string name="background_brickwall_v2">Tuğla duvar V2</string>
+    <string name="background_brickwall_v3">Tuğla duvar V3</string>
+    <plurals name="balloons_level_details_count">
+        <item quantity="one">%1$d balon</item>
+        <item quantity="other">%1$d balon</item>
+    </plurals>
+
+</resources>

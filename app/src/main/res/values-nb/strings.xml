@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="balls">Ballonger</string>
+    <string name="worldview">Bakgrunn</string>
+    <string name="background_fortress">Festning</string>
+    <string name="background_gradient_v1">Fargeovergang V1</string>
+    <string name="background_gradient_v2">Fargeovergang V2</string>
+    <string name="background_gradient_v3">Fargeovergang V3</string>
+    <string name="background_brickwall_v1">Murvegg V1</string>
+    <string name="background_brickwall_v2">Murvegg V2</string>
+    <string name="background_brickwall_v3">Murvegg V3</string>
+    <plurals name="balloons_level_details_count">
+        <item quantity="one">%1$d ballong</item>
+        <item quantity="other">%1$d ballonger</item>
+    </plurals>
+
+</resources>

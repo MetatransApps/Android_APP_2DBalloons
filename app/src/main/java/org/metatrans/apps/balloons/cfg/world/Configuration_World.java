@@ -17,13 +17,15 @@ public class Configuration_World extends Configuration_World_Base {
 	
 	private String getName(float spaceMultiplier) {
 		
-		String name = Application_Base.getInstance().getString(R.string.level) + " " + getID();
+		//Localization: complete formatted resources instead of concatenated label/number/unit fragments
+		String name = Application_Base.getInstance().getString(org.metatrans.commons.R.string.level_number, getID());
 
 		IConfigurationWorld world_cfg = ConfigurationUtils_Level.getInstance().getConfigByID(getID());
 
 		int count_balloons_all = WorldGenerator_StopTheBalls.getBalloonsCount_Reduced(world_cfg.getSpaceMultiplier());
 		
-		name += " (" + count_balloons_all + " " + Application_Base.getInstance().getString(R.string.balls) + ")";
+		name = Application_Base.getInstance().getString(org.metatrans.commons.R.string.level_name_with_details, name,
+				Application_Base.getInstance().getResources().getQuantityString(R.plurals.balloons_level_details_count, count_balloons_all, count_balloons_all));
 		
 		return name;
 	}
