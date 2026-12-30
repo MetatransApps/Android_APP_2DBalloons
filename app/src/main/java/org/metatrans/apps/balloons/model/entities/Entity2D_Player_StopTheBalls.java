@@ -19,6 +19,7 @@ import org.metatrans.commons.graphics2d.model.entities.Entity2D_Moving;
 import org.metatrans.commons.graphics2d.model.entities.Entity2D_Player;
 import org.metatrans.commons.graphics2d.model.entities.IEntity2D;
 import org.metatrans.commons.model.LevelResult_Base;
+import org.metatrans.commons.engagement.reminders.ReminderEvents;
 
 import android.graphics.Bitmap;
 import android.graphics.RectF;
@@ -130,6 +131,9 @@ public class Entity2D_Player_StopTheBalls extends Entity2D_Player {
 		if (!getGameData().level_completed && levelCompletedCondition()) {
 			
 			getGameData().level_completed = true;
+
+			//Inactivity reminders (opt-in per application): a completed level
+			ReminderEvents.onEvent(Application_Base.getInstance(), ReminderEvents.EVENT_LEVEL_COMPLETED);
 			
 			getGameData().count_stars = 3;//Work around
 			
